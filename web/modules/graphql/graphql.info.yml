@@ -1,0 +1,11 @@
+name: GraphQL
+type: module
+description: "Base module for integrating GraphQL with Drupal."
+package: GraphQL
+configure: graphql.config_page
+core_version_requirement: ^9 || ^10 || ^11
+
+# Information added by Drupal.org packaging script on 2024-10-31
+version: '8.x-3.6'
+project: 'graphql'
+datestamp: 1730360536

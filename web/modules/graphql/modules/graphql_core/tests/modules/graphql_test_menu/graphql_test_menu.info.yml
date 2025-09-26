@@ -1,0 +1,12 @@
+name: "GraphQL Tests: Menu"
+type: module
+package: Testing
+core_version_requirement: ^9 || ^10 || ^11
+hidden: TRUE
+dependencies:
+  - drupal:system
+
+# Information added by Drupal.org packaging script on 2024-10-31
+version: '8.x-3.6'
+project: 'graphql'
+datestamp: 1730360536
